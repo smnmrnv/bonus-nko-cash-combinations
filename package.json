@@ -1,0 +1,14 @@
+{
+  "name": "bonus-nko-cash-combinations",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Educational exact cash-combination ledger and a separately labelled unrounded polynomial sum",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test cash-combinations.test.mjs",
+    "examples": "node examples.mjs"
+  },
+  "files": ["cash-combinations.mjs", "examples.mjs"]
+}
